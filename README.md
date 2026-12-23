@@ -5,7 +5,7 @@ Business analytics project analyzing global electronics retail sales using MySQL
 Analyze historical sales data from a global electronics retailer to identify sales trends, product and category performance, and customer and geographic patterns.
 
 ## Data and files
-The analysis uses sales and product data. The dataset source and date coverage still need to be identified here.
+The analysis uses sales and product data from the [Global Electronics Retailer dataset](https://mavenanalytics.io/data-playground/global-electronics-retailer), which Maven Analytics credits to Microsoft. The sales data covers order dates from January 1, 2016 to February 20, 2021.
 The repository contains MySQL 8.x queries, a Power BI project, and a PDF report with analysis and findings.
 
 ## Approach
